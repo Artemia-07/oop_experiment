@@ -5,7 +5,6 @@ public class DisplayMessage {
         String str3 = "from";
         String str4 = "Java!";
         
-        // Concatenating multiple strings
         String message = str1 + " " + str2 + " " + str3 + " " + str4;
         
         System.out.println(message);
