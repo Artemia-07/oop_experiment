@@ -1,6 +1,6 @@
 public class OperationSwitch {
     public static void main(String[] args) {
-        int z = 1;
+        int z = 3;
         int x = 4, y = 2;
         switch (z) {
             case 0:
