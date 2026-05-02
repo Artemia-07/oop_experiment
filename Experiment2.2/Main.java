@@ -1,6 +1,6 @@
 public class Main {
     public static void main(String[] args) {
-        Bird bird = new Bird(1, "short");
+        Bird2 bird = new Bird2(1, "short");
         bird.displayInfo();
         System.out.println();
         bird.reproduce();
