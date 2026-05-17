@@ -1,0 +1,5 @@
+2025-01-15 10:23:45 INFO User login successful
+2025-01-15 10:24:02 ERROR Database connection timeout
+2025-01-15 10:24:10 CRITICAL Disk space is below 5%
+2025-01-15 10:25:01 WARNING High memory usage
+2025-01-15 10:26:33 ERROR NullPointerException in module X
