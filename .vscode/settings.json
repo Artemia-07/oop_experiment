@@ -1,5 +1,6 @@
 {
     "java.project.sourcePaths": [
+        "Experiment3.2",
         "Experiment3.1",
         "Experiment2.2",
         "Experiment2.1",
@@ -10,6 +11,6 @@
         "Exercise3",
         "Exercise2",
         "Exercise1",
-        "Experiment3.2"
+        "Experiment4.1"
     ]
 }

@@ -1,0 +1,4 @@
+apple banana apple cherry date
+banana date apple fig grape
+apple fig grape banana cherry
+date banana apple fig cherry
